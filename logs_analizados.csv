@@ -1,0 +1,11 @@
+usuario,hora,pais,intentos_fallidos,sospechoso
+ana,9,Colombia,0,False
+carlos,14,Colombia,1,False
+ana,3,Rusia,5,True
+lucia,11,Colombia,0,False
+pedro,2,Colombia,4,True
+carlos,16,Mexico,0,True
+maria,10,Colombia,1,False
+pedro,4,Brasil,6,True
+Jason,3,Colombia,8,True
+Marie,15,Rusia,12,True
