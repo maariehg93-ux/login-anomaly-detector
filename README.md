@@ -1,3 +1,5 @@
+**[English](README.md) | [Español](README.es.md)**
+
 # Login Anomaly Detector
 
 A lightweight Python project that combines data analysis and cybersecurity fundamentals to flag suspicious login attempts from simulated access logs.
